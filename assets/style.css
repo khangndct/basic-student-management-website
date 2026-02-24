@@ -1,0 +1,150 @@
+/* === Google-Inspired Form Styling === */
+
+/* Base layout */
+body {
+    font-family: 'Roboto', 'Segoe UI', Tahoma, sans-serif;
+    background-color: #fafafa;
+    color: #202124;
+    margin: 0;
+    padding: 50px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Title styling (optional if you add a header) */
+h1 {
+    color: #4285F4;
+    font-weight: 500;
+    margin-bottom: 30px;
+    letter-spacing: 0.5px;
+}
+
+/* Common form container style */
+form {
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(60,64,67,0.15);
+    padding: 24px 28px;
+    margin: 20px 0;
+    width: 350px;
+    transition: box-shadow 0.2s ease;
+}
+
+form:hover {
+    box-shadow: 0 4px 12px rgba(60,64,67,0.2);
+}
+
+/* Remove bullet points */
+form ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+form li {
+    margin-bottom: 16px;
+}
+
+/* Inputs */
+input[type="number"],
+input[type="text"] {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #dadce0;
+    border-radius: 6px;
+    font-size: 15px;
+    outline: none;
+    box-sizing: border-box;
+    transition: all 0.2s ease;
+}
+
+input[type="number"]:focus,
+input[type="text"]:focus {
+    border-color: #4285F4;
+    box-shadow: 0 0 4px rgba(66,133,244,0.3);
+}
+
+/* Submit buttons styled with Google colors */
+input[type="submit"] {
+    width: 100%;
+    font-weight: 500;
+    font-size: 15px;
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    color: #fff;
+    cursor: pointer;
+    transition: background-color 0.25s ease;
+}
+
+/* POST form button – Google Blue */
+#form-post input[type="submit"] {
+    background-color: #4285F4;
+}
+
+#form-post input[type="submit"]:hover {
+    background-color: #3367D6;
+}
+
+/* SEARCH form button – Google Green */
+#form-search input[type="submit"] {
+    background-color: #34A853;
+}
+
+#form-search input[type="submit"]:hover {
+    background-color: #2C8E47;
+}
+
+/* Result area */
+#result-area {
+    border: 1px solid #dadce0;
+    background: #f8f9fa;
+    border-radius: 6px;
+    padding: 10px;
+    font-size: 15px;
+    color: #202124;
+    min-height: 24px;
+    text-align: left;
+}
+
+/* Accent bars on left inspired by Google colors */
+#form-post {
+    border-left: 5px solid #4285F4;
+}
+
+#form-search {
+    border-left: 5px solid #34A853;
+}
+
+/* Subtle animation on hover */
+#form-post:hover, #form-search:hover {
+    transform: translateY(-2px);
+}
+
+/* Responsive layout */
+@media (max-width: 480px) {
+    form {
+        width: 90%;
+        padding: 18px 22px;
+    }
+}
+
+/* Optional: Add Google color bar at the bottom */
+footer {
+    margin-top: 40px;
+    width: 100px;
+    height: 4px;
+    display: flex;
+    justify-content: space-between;
+}
+
+footer div {
+    width: 22%;
+    height: 100%;
+}
+
+footer .blue { background-color: #4285F4; }
+footer .red { background-color: #EA4335; }
+footer .yellow { background-color: #FBBC05; }
+footer .green { background-color: #34A853; }
